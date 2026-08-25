@@ -1,6 +1,6 @@
 """
 Generates synthetic customer records with Faker (same logic as faker.ipynb)
-and uploads the CSV straight to S3 every minute — replaces the NiFi
+and uploads the CSV straight to S3 every minute  replaces the NiFi
 ListFile -> FetchFile -> PutS3Object flow.
 
 Runs on the EC2 instance provisioned by terraform/main.tf, which already
